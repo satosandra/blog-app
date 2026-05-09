@@ -7,7 +7,7 @@ import { PROJECTS } from "@consts";
 
 const projects = await getCollection("projects", ({ data }) => !data.draft);
 
-// Sort by priority first, then year (most recent first), then by featured
+
 const sortedProjects = projects.sort((a, b) => {
   // Priority first (higher priority = first)
   const priorityA = a.data.priority ?? 0;
